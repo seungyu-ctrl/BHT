@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>한국사 벼락치기 사업</title>
+    <style>
+        /* 기본 디자인 */
+        body { font-family: 'Arial', sans-serif; text-align: center; transition: 0.5s; padding: 20px; }
+        body.dark-mode { background-color: #1a1a1a; color: #f0f0f0; }
+
+        /* 웹툰 카드 디자인 */
+        .webtoon-container {
+            max-width: 400px;
+            margin: 20px auto;
+            border: 5px solid #333;
+            border-radius: 20px;
+            overflow: hidden;
+            background-color: #f9f9f9;
+            color: black;
+        }
+
+        .webtoon-image-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: skyblue; /* 금색 배경 (역사 느낌) */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+        }
+
+        .speech-bubble {
+            padding: 20px;
+            font-size: 18px;
+            line-height: 1.6;
+            border-top: 3px solid #333;
+        }
+
+        button { padding: 10px 20px; cursor: pointer; border-radius: 5px; border: none; background: #333; color: white; margin: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>🇰🇷 누구나 쉬운 한국사</h1>
+    
+    <button onclick="toggleDarkMode()">🌙 밤샘 공부 모드</button>
+
+    <div class="webtoon-container">
+        <div class="webtoon-image-placeholder">
+            👑 </div>
+        <div class="speech-bubble">
+            "이순신이 <br> 전쟁을  <strong>했던</strong>년도."
+        </div>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <p>Q. 이순신 장군이 전쟁한 싸움은?</p>
+        <button onclick="checkAnswer('임진왜란 발생')">임진왜란 발생</button>
+        <button onclick="checkAnswer('을사조약')">을사조약</button>
+    </div>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+        }
+
+        function checkAnswer(answer) {
+            if(answer === '임진왜란 발생') {
+                alert("정답! 연도는 1529년입니다! . 🎉");
+            } else {
+                alert("오답!! . 📚");
+            }
+        }
+    </script>
+
+</body>
+</html>
